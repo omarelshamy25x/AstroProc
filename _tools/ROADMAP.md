@@ -25,7 +25,7 @@ captures). How to share them: #31.
 The current direction is a suite that is easy to try and to contribute to. Best first; each is described
 in the section named.
 
-1. **A first-run tour** (*Ideas pool*).
+1. **A first-run tour** (#76).
 2. **The results gallery, presets and the compare view** (*AstroProc*, *The whole suite*).
 
 After those, the tier 1 ideas first: the field-fill rating as a filter, and your horizon and several sites
@@ -438,7 +438,7 @@ a fuller description (and, when it becomes *queued*, its issue). A few may partl
   flagged (or stopped), so a hung run doesn't block the queue.
 - **idea (tier 1, effort S): what changed after an update**: the sample library run again and the outputs
   that moved shown, before real data meets the new version.
-- **idea (tier 2, effort S-M): a first-run tour**, a short walkthrough in the window for new users.
+- **idea (tier 2, effort S-M): a first-run tour** (#76), a short walkthrough in the window for new users.
 
 **Medium (effort M)**
 
